@@ -1,0 +1,170 @@
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrendShop 2025</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    header {
+      background: #fff;
+      padding: 30px 0;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #555;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #007BFF;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .card-body h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .card-body p {
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    .price {
+      font-size: 1.1rem;
+      font-weight: bold;
+      margin: 10px 0;
+      color: #222;
+    }
+
+    .button {
+      display: inline-block;
+      background: #007BFF;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .button:hover {
+      background: #0056b3;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding: 30px 0;
+      background-color: #f1f1f1;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>TrendShop 2025</h1>
+      <nav>
+        <a href="#">Start</a>
+        <a href="#products">Produkte</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <section id="products" class="products">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Smart+Mug" alt="Smart Mug">
+        <div class="card-body">
+          <h3>Smart Mug</h3>
+          <p>Intelligenter Thermobecher – hält Getränke 4 Stunden warm.</p>
+          <div class="price">€129,99</div>
+          <a href="#" class="button">Jetzt kaufen</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Eco+Bottle" alt="Eco Bottle">
+        <div class="card-body">
+          <h3>Eco Trinkflasche</h3>
+          <p>Nachhaltige & BPA-freie Flasche für jeden Tag.</p>
+          <div class="price">€24,95</div>
+          <a href="#" class="button">Jetzt kaufen</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Smart+Lamp" alt="Smart LED Lampe">
+        <div class="card-body">
+          <h3>Smart LED Lampe</h3>
+          <p>Farbwechsel & Sprachsteuerung – smartes Wohnen leicht gemacht.</p>
+          <div class="price">€39,90</div>
+          <a href="#" class="button">Jetzt kaufen</a>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      &copy; 2025 TrendShop. Alle Rechte vorbehalten.
+    </footer>
+  </div>
+</body>
+</html>
